@@ -1,0 +1,26 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "headed": "npx playwright test --headed",
+    "ui": "npx playwright test --ui",
+    "config": "npx playwright test --config=playwright.config1.js",
+    "chrome": "npx playwright test --config=playwright.config1.js --project=chrome",
+    "webtag": "npx playwright test --grep @web"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^25.9.1",
+    "allure-playwright": "^3.10.2"
+  },
+  "dependencies": {
+    "exceljs": "^3.4.0"
+  }
+}

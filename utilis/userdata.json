@@ -1,0 +1,21 @@
+[{
+    "username":"standard_user",
+    "password":"secret_sauce",
+       
+    "productname":"Sauce Labs Fleece Jacket",
+    "firstname":"Amrita",
+    "lastname":"Ajay",
+    "postalcode":"48823"
+
+},
+{
+    "username":"standard_user",
+    "password":"secret_sauce",
+       
+    "productname":"Sauce Labs Bolt T-Shirt",
+    "firstname":"Vidyut",
+    "lastname":"Ajay",
+    "postalcode":"48823"
+
+}]
+
